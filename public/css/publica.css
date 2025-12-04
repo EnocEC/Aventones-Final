@@ -79,23 +79,6 @@ body {
     margin-right: 45px;
 }
 
-.cont-mini {
-    width: 500px;
-    min-width: 400px;
-    margin: 0 auto;
-    display: none;
-    position: absolute;
-    top: 130%;   
-    left: 450px;
-    flex: none;
-}
-
-.miniMenu {
-    width: 30%;
-    text-align: left;
-    list-style: none;
-}
-
 .fila {
     margin-left: 5px;
     padding-left: 5px;
@@ -104,6 +87,19 @@ body {
 
 .fila a{
     text-decoration: none;
+}
+
+.title{
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    margin-left: 350px;
+}
+
+.btn.sesion{
+    margin-left: 475px;
 }
 
 .title h1 {
@@ -143,6 +139,17 @@ hr {
     margin-left: 20px;
 }
 
+.dos input{
+    margin-left: 32px;
+}
+
+.partida{
+    height: 40px;
+    width: 200px;
+}
+
+
+
 .dia{
     margin-left: 177px;
     margin-right: -330px;
@@ -160,6 +167,8 @@ hr {
     justify-content: space-around;
 }
 
+
+
 .btn{
     display: inline-block;
     text-decoration: none;
@@ -176,11 +185,6 @@ hr {
 
 #camp{
     margin-left: 25px;
-}
-
-.partida{
-    height: 35px;
-    width: 100px;
 }
 
 .texto{
@@ -243,12 +247,6 @@ tr a {
     margin-left: -18px;
 }
 
-#mapa{
-    width: 90%;
-    margin: 0 auto;
-    margin-top: -395px;
-    margin-bottom: -60px;
-}
 
 .image{
     width: 100%;

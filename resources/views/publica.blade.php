@@ -1,18 +1,21 @@
 @extends('layout.app')
 
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('css/publica.css') }}">
+<link rel="stylesheet" href="{{ asset('css/publica.css') }}">
 @endpush
 
 @section('contenido')
 
 <section class="title">
-    <h1>Rides Disponibles</h1>
-    <hr/>
+    <div>
+        <h1>Rides Disponibles</h1>
+        <hr />
+    </div>
+    <a href="/login" class="btn sesion">Iniciar Sesión</a>
 </section>
 
-<div class="container-info">
-
+<form action="/publica" method="post" class="container-info">
+    @csrf
     <div class="row dos">
         <div>
             <label>Salida</label>
@@ -31,7 +34,7 @@
     <div class="row dos">
         <div>
             <label for="ordenarPor">Buscar por:</label>
-            <select name="ordenarPor" id="ordenarPor">
+            <select name="ordenarPor" class="partida">
                 <option value="fecha">Fecha</option>
                 <option value="salida">Lugar de Origen</option>
                 <option value="llegada">Lugar de Destino</option>
@@ -40,15 +43,17 @@
 
         <div>
             <label for="direccion">Orden:</label>
-            <select name="direccion" id="direccion">
+            <select name="direccion" class="partida">
                 <option value="ASC">Ascendente</option>
                 <option value="DESC">Descendente</option>
             </select>
         </div>
     </div>
 
+    <button type="submit" class="btn">Buscar</button>
+
     <br>
-</div>
+</form>
 
 <br><br>
 
@@ -56,8 +61,8 @@
     <table>
         <thead>
             <tr>
-                <th>From</th>
-                <th>To</th>
+                <th>Salida</th>
+                <th>Llegada</th>
                 <th>Asientos Disponibles</th>
                 <th>Carro</th>
                 <th>Costo</th>
