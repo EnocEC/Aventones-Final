@@ -1,0 +1,280 @@
+:root {
+  --verde-principal: rgb(82, 183, 136);
+  --tabla: rgb(183, 183, 183);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+.container {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.logo img {
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+
+.navContainer {
+    background-color: whitesmoke;
+    width: 90%;
+    height: 80px;
+    margin: auto;
+    display: flex;
+}
+
+.navContainer nav {
+    display: flex;
+    width: 100%;
+    align-items: center;
+
+}
+
+.boton {
+    background-color: whitesmoke;
+    text-decoration: none;
+    font-size: 25px;
+    color: gray;
+    height: 80px;
+    width: 240px;
+    line-height: 80px;
+    margin: 0;
+}
+
+.Rides {
+    background-color: var(--verde-principal);
+    color: white;
+    width: 160px;
+
+}
+
+.search {
+    position: relative;
+    margin: auto;
+    display: flex;
+}
+
+#search {
+    width: 415px;
+    height: 45px;
+    border-radius: 6px;
+    font-size: 25px;
+    margin-right: 80px;
+}
+
+#user {
+    width: 60px;
+    height: 50px;
+    margin-right: 45px;
+}
+
+.cont-mini {
+    width: 500px;
+    min-width: 400px;
+    margin: 0 auto;
+    display: none;
+    position: absolute;
+    top: 130%;   
+    left: 450px;
+    flex: none;
+}
+
+.miniMenu {
+    width: 30%;
+    text-align: left;
+    list-style: none;
+}
+
+.fila {
+    margin-left: 5px;
+    padding-left: 5px;
+    border: solid 1px black;
+}
+
+.fila a{
+    text-decoration: none;
+}
+
+.title h1 {
+    margin: 35px;
+    font-weight: 300;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+hr {
+    width: 175px;
+    margin: 10px auto 30px auto;
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.container-info{
+    width: 90%;
+    height: 170px;
+    margin: 0 auto;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid;
+}
+
+.row{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+}
+
+.dos select{
+    margin-left: 20px;
+}
+
+.dia{
+    margin-left: 177px;
+    margin-right: -330px;
+}
+
+.dias{
+    width: 60%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+}
+
+.dos{
+    width: 86%;
+    justify-content: space-around;
+}
+
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--verde-principal);
+    width: 150px;
+    height: 40px;
+    line-height: 35px;
+    color: white;
+    font-size: 16px;
+    border: 1px solid gray;
+    border-radius: 2px;
+    margin-left: 30px;
+}
+
+#camp{
+    margin-left: 25px;
+}
+
+.partida{
+    height: 35px;
+    width: 100px;
+}
+
+.texto{
+    width: 90%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+span{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.table {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 400px;
+}
+
+table {
+    width: 100%;
+    color: black;
+    font-size: 14px;
+    table-layout: fixed;
+    border-color: gray;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #E5E5E5;
+}
+
+th {
+    padding: 10px 15px;
+    border: 1px solid var(--tabla);
+    font-weight: 650;
+}
+
+.sizeTh {
+    width: 100px;
+}
+
+td {
+
+    padding: 10px 15px;
+    border: 1px solid var(--tabla);
+    font-weight: 400;
+}
+
+tr a {
+    color: var(--verde-principal);
+}
+
+.logos{
+    max-width: 50px;
+    vertical-align: middle;
+}
+
+.tres{
+    margin-left: -18px;
+}
+
+#mapa{
+    width: 90%;
+    margin: 0 auto;
+    margin-top: -395px;
+    margin-bottom: -60px;
+}
+
+.image{
+    width: 100%;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 20px 0;
+    background-color: #fff;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+footer hr {
+    width: 100%;
+    height: 1px;
+}
+
+.footer-links {
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 5px;
+}
+
