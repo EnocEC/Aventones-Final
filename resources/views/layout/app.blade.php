@@ -14,6 +14,14 @@
             <img src="{{ asset('imagenes/logoAventones.png') }}" />
         </header>
 
+        <section class="title">
+            <div>
+                @yield('titulo')
+                <hr />
+            </div>
+            @yield('botonSesion')
+        </section>
+
         @yield('contenido')
 
     </main>

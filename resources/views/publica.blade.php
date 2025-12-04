@@ -6,13 +6,13 @@
 
 @section('contenido')
 
-<section class="title">
-    <div>
-        <h1>Rides Disponibles</h1>
-        <hr />
-    </div>
-    <a href="/login" class="btn sesion">Iniciar Sesión</a>
-</section>
+@section('titulo')
+<h1>Rides Disponibles</h1>
+@endsection
+
+@section('botonSesion')
+<a href="/login" class="btn sesion">Iniciar Sesión</a>
+@endsection
 
 <form action="/publica" method="post" class="container-info">
     @csrf
